@@ -1,0 +1,19 @@
+{
+	"name": "taxi-ads-bot",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"dev": "nodemon index.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"dependencies": {
+		"better-sqlite3": "^12.5.0",
+		"dotenv": "^17.2.3",
+		"nodemon": "^3.1.11",
+		"telegraf": "^4.16.3"
+	}
+}
